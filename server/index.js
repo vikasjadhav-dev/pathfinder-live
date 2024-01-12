@@ -204,3 +204,5 @@ server.listen(PORT, () => {
 // @version v5-hardened
 
 // @version v1-express-only
+
+// @version v2-websocket
