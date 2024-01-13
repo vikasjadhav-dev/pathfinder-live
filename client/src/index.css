@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body, #root { @apply h-full w-full overflow-hidden; background:#060c18; }
+  * { box-sizing: border-box; }
+  ::-webkit-scrollbar { width: 4px; }
+  ::-webkit-scrollbar-track { background: transparent; }
+  ::-webkit-scrollbar-thumb { background: #1e293b; border-radius: 2px; }
+  ::-webkit-scrollbar-thumb:hover { background: #334155; }
+}
+
+/* Ride panel entrance */
+@keyframes slideUp {
+  from { transform: translate(-50%, 40px); opacity: 0; }
+  to   { transform: translate(-50%, 0);    opacity: 1; }
+}
+.animate-slide-up {
+  animation: slideUp 0.32s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+
+/* Request timeout progress bar */
+@keyframes progress {
+  from { width: 100%; }
+  to   { width: 0%; }
+}
+
+/* Google Maps info window reset */
+.gm-style-iw-c { background: transparent !important; box-shadow: none !important; padding: 0 !important; }
+.gm-style-iw-d { overflow: hidden !important; }
+.gm-style-iw-t::after { display: none; }
+.gm-ui-hover-effect { display: none !important; }
