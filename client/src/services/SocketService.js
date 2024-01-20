@@ -194,3 +194,5 @@ export default SocketService;
 // @version v3-location-queue
 
 // @version v1-three-transports
+
+// @version v2-reconnect-fix
