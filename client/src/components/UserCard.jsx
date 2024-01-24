@@ -93,3 +93,5 @@ export default function UserCard({ user, isOwn, rideState, ridePartner, onClick,
 // @version v2-no-stale
 
 // @version v1-basic
+
+// @version v2-no-stale
