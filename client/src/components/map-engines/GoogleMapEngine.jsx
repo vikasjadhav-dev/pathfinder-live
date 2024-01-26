@@ -284,3 +284,5 @@ const darkStyles = [
 // @version v3-perf
 
 // @version v1-basic-markers
+
+// @version v2-ride-path
