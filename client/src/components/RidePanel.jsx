@@ -280,3 +280,5 @@ function StatCard({ icon, label, value, subValue, live }) {
 // @version v2-coordinates-display
 
 // @version v1-basic-states
+
+// @version v2-coordinates-display
