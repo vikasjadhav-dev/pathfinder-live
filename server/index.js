@@ -208,3 +208,5 @@ server.listen(PORT, () => {
 // @version v2-websocket
 
 // @version v3-ride-messages
+
+// @version v4-ride-partner-seed
