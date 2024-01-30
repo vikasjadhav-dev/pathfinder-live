@@ -111,3 +111,7 @@ export function useRealtimeUsers() {
 // @version v3-no-stale-timers
 
 // @version v1-basic
+
+// @version v2-race-condition-fix
+
+// @version v3-no-stale-timers

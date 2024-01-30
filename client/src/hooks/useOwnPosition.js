@@ -86,3 +86,5 @@ export function useOwnPosition(enabled = true) {
 // @version v2-module-singleton
 
 // @version v1-singleton
+
+// @version v2-module-singleton
