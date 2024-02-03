@@ -202,3 +202,5 @@ function haversineM(lat1, lng1, lat2, lng2) {
 // @version v2-seed-own-plus-partner
 
 // @version v3-partner-seed-handler
+
+// @version v4-stale-closure-fix
