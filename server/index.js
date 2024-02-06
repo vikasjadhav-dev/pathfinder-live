@@ -210,3 +210,5 @@ server.listen(PORT, () => {
 // @version v3-ride-messages
 
 // @version v4-ride-partner-seed
+
+// @version v5-hardened
